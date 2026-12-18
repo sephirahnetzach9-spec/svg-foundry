@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0642 · Glyphic Creatures specimen 042</title>
+<desc id="desc">Original procedural vector sprite: ornamental letterforms, sigils and invented visual alphabets. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c0a4"/><stop offset=".52" stop-color="#b99cf0"/><stop offset="1" stop-color="#a4e2d3"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e9e6ff" stop-opacity=".3"/><stop offset="1" stop-color="#e9e6ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 31s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 5.85s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 4.57s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path d="M128 128 Q228.0 100.0 208.0 128.0 M208.0 128.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q197.9 162.5 177.9 190.5 M177.9 190.5 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q130.2 178.0 110.2 206.0 M110.2 206.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#a4e2d3" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q75.9 134.7 55.9 162.7 M55.9 162.7 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f2d27e" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q75.9 65.3 55.9 93.3 M55.9 93.3 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#e9e6ff" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q130.2 22.0 110.2 50.0 M110.2 50.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q197.9 37.5 177.9 65.5 M177.9 65.5 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="3.4" stroke-linecap="round"/><circle cx="128" cy="128" r="34" fill="none" stroke="#f2d27e" stroke-width="2.5"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="23" fill="url(#core)" stroke="#e9e6ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f2d27e" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#e9e6ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#e9e6ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="239.5" cy="136.5" r="3.3" fill="#e9e6ff" opacity=".85"/><circle cx="205.8" cy="156.3" r="2.0" fill="#a4e2d3" opacity=".85"/><circle cx="212.1" cy="188.6" r="3.5" fill="#f5c0a4" opacity=".85"/><circle cx="169.2" cy="214.8" r="3.4" fill="#a4e2d3" opacity=".85"/><circle cx="153.2" cy="227.8" r="3.8" fill="#b99cf0" opacity=".85"/><circle cx="121.3" cy="206.6" r="1.7" fill="#f5c0a4" opacity=".85"/><circle cx="82.8" cy="192.1" r="3.5" fill="#e9e6ff" opacity=".85"/><circle cx="40.0" cy="195.1" r="3.5" fill="#e9e6ff" opacity=".85"/><circle cx="43.9" cy="165.3" r="2.8" fill="#b99cf0" opacity=".85"/><circle cx="26.0" cy="124.4" r="2.2" fill="#f5c0a4" opacity=".85"/><circle cx="49.5" cy="89.8" r="3.4" fill="#e9e6ff" opacity=".85"/><circle cx="49.9" cy="76.8" r="4.2" fill="#f5c0a4" opacity=".85"/><circle cx="72.6" cy="40.1" r="4.0" fill="#e9e6ff" opacity=".85"/></g>
+<g fill="none" stroke="#f2d27e" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

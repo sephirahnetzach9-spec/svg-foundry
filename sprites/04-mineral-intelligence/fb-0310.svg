@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0310 · Mineral Intelligence specimen 010</title>
+<desc id="desc">Original procedural vector sprite: crystals, mineral lattices and alien gemstones. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ee7e5"/><stop offset=".52" stop-color="#b7a1ff"/><stop offset="1" stop-color="#f2a9d2"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d5f1ff" stop-opacity=".3"/><stop offset="1" stop-color="#d5f1ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 36s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 4.74s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 4.28s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><polygon points="157.86,124.40 217.95,128.00 160.48,131.92 128.00,128.00" fill="#b7a1ff" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="152.65,147.35 196.26,196.26 151.12,157.46 128.00,128.00" fill="#8ee7e5" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="133.08,170.17 128.00,228.44 123.35,166.53 128.00,128.00" fill="#f2a9d2" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="100.85,162.59 55.08,200.92 95.68,153.36 128.00,128.00" fill="#8ee7e5" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="97.52,131.67 30.79,128.00 97.08,124.27 128.00,128.00" fill="#f7d78c" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="97.92,104.39 55.60,55.60 107.31,101.63 128.00,128.00" fill="#f7d78c" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="123.43,90.10 128.00,30.37 132.99,86.63 128.00,128.00" fill="#f7d78c" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="154.67,94.02 191.28,64.72 158.87,103.77 128.00,128.00" fill="#8ee7e5" fill-opacity=".48" stroke="#d5f1ff" stroke-width="1.6"/><polygon points="128,35 157,92 185,128 157,164 128,221 99,164 71,128 99,92" fill="none" stroke="#b7a1ff" stroke-width="2"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="21" fill="url(#core)" stroke="#d5f1ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f7d78c" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#d5f1ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#d5f1ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="215.5" cy="125.0" r="3.4" fill="#d5f1ff" opacity=".85"/><circle cx="223.7" cy="155.6" r="2.6" fill="#b7a1ff" opacity=".85"/><circle cx="194.2" cy="184.5" r="1.9" fill="#d5f1ff" opacity=".85"/><circle cx="174.3" cy="191.7" r="1.6" fill="#8ee7e5" opacity=".85"/><circle cx="154.6" cy="228.6" r="4.1" fill="#b7a1ff" opacity=".85"/><circle cx="114.8" cy="234.6" r="3.6" fill="#d5f1ff" opacity=".85"/><circle cx="88.0" cy="204.7" r="3.5" fill="#b7a1ff" opacity=".85"/><circle cx="39.6" cy="195.3" r="1.6" fill="#f7d78c" opacity=".85"/><circle cx="41.5" cy="164.4" r="4.2" fill="#f7d78c" opacity=".85"/><circle cx="44.1" cy="137.4" r="1.9" fill="#f2a9d2" opacity=".85"/><circle cx="46.9" cy="88.9" r="4.0" fill="#f7d78c" opacity=".85"/><circle cx="65.3" cy="63.1" r="2.0" fill="#8ee7e5" opacity=".85"/><circle cx="77.9" cy="33.1" r="3.2" fill="#f2a9d2" opacity=".85"/><circle cx="119.8" cy="30.9" r="3.7" fill="#b7a1ff" opacity=".85"/></g>
+<g fill="none" stroke="#f7d78c" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

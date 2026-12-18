@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0837 · Living Architecture specimen 037</title>
+<desc id="desc">Original procedural vector sprite: cathedral organisms, arches, spires and sacred geometry. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8c38b"/><stop offset=".52" stop-color="#c8a4e9"/><stop offset="1" stop-color="#a6d8d2"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#f29dbb" stop-opacity=".3"/><stop offset="1" stop-color="#f29dbb" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 25s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 5.94s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 5.27s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path d="M128 128 L213.0 128.0 M170.5 128.0 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#e8c38b" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L188.1 188.1 M158.1 158.1 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#c8a4e9" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L128.0 213.0 M128.0 170.5 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#a6d8d2" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L67.9 188.1 M97.9 158.1 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#f1e6d2" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L43.0 128.0 M85.5 128.0 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#f29dbb" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L67.9 67.9 M97.9 97.9 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#e8c38b" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L128.0 43.0 M128.0 85.5 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#c8a4e9" stroke-width="3.2" stroke-linecap="round"/><path d="M128 128 L188.1 67.9 M158.1 97.9 q-18 -24 0 -39 q18 15 0 39" fill="none" stroke="#a6d8d2" stroke-width="3.2" stroke-linecap="round"/><circle cx="128" cy="128" r="26" fill="none" stroke="#f1e6d2" stroke-width="1.4" stroke-dasharray="3 5"/><circle cx="128" cy="128" r="43" fill="none" stroke="#f1e6d2" stroke-width="1.4" stroke-dasharray="3 5"/><circle cx="128" cy="128" r="60" fill="none" stroke="#f1e6d2" stroke-width="1.4" stroke-dasharray="3 5"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="16" fill="url(#core)" stroke="#f29dbb" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f1e6d2" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#f29dbb" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#f29dbb" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="212.3" cy="122.1" r="3.7" fill="#f29dbb" opacity=".85"/><circle cx="210.0" cy="151.9" r="2.5" fill="#c8a4e9" opacity=".85"/><circle cx="197.9" cy="177.5" r="4.4" fill="#f29dbb" opacity=".85"/><circle cx="171.0" cy="209.4" r="4.0" fill="#f29dbb" opacity=".85"/><circle cx="145.4" cy="208.9" r="2.1" fill="#f29dbb" opacity=".85"/><circle cx="111.5" cy="222.6" r="2.7" fill="#e8c38b" opacity=".85"/><circle cx="83.8" cy="194.1" r="3.4" fill="#c8a4e9" opacity=".85"/><circle cx="66.7" cy="179.8" r="2.0" fill="#e8c38b" opacity=".85"/><circle cx="43.6" cy="168.1" r="3.1" fill="#a6d8d2" opacity=".85"/><circle cx="27.7" cy="138.8" r="2.1" fill="#e8c38b" opacity=".85"/><circle cx="33.3" cy="93.8" r="3.7" fill="#e8c38b" opacity=".85"/><circle cx="58.1" cy="75.1" r="2.4" fill="#e8c38b" opacity=".85"/><circle cx="79.9" cy="60.2" r="3.9" fill="#e8c38b" opacity=".85"/><circle cx="105.8" cy="37.2" r="3.8" fill="#e8c38b" opacity=".85"/><circle cx="148.9" cy="29.2" r="4.2" fill="#f1e6d2" opacity=".85"/><circle cx="176.0" cy="46.8" r="1.6" fill="#a6d8d2" opacity=".85"/><circle cx="199.8" cy="58.6" r="4.0" fill="#e8c38b" opacity=".85"/><circle cx="233.3" cy="99.8" r="3.5" fill="#f1e6d2" opacity=".85"/></g>
+<g fill="none" stroke="#f1e6d2" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

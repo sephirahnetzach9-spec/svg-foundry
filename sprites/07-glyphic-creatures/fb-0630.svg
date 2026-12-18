@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0630 · Glyphic Creatures specimen 030</title>
+<desc id="desc">Original procedural vector sprite: ornamental letterforms, sigils and invented visual alphabets. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c0a4"/><stop offset=".52" stop-color="#b99cf0"/><stop offset="1" stop-color="#a4e2d3"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e9e6ff" stop-opacity=".3"/><stop offset="1" stop-color="#e9e6ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 42s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 4.38s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 4.53s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path d="M128 128 Q228.0 100.0 208.0 128.0 M208.0 128.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q197.9 162.5 177.9 190.5 M177.9 190.5 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q130.2 178.0 110.2 206.0 M110.2 206.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#a4e2d3" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q75.9 134.7 55.9 162.7 M55.9 162.7 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f2d27e" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q75.9 65.3 55.9 93.3 M55.9 93.3 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#e9e6ff" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q130.2 22.0 110.2 50.0 M110.2 50.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="2.9" stroke-linecap="round"/><path d="M128 128 Q197.9 37.5 177.9 65.5 M177.9 65.5 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="2.9" stroke-linecap="round"/><circle cx="128" cy="128" r="34" fill="none" stroke="#f2d27e" stroke-width="2.5"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="23" fill="url(#core)" stroke="#e9e6ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f2d27e" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#e9e6ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#e9e6ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="237.2" cy="130.9" r="2.4" fill="#f5c0a4" opacity=".85"/><circle cx="232.0" cy="160.0" r="3.8" fill="#f5c0a4" opacity=".85"/><circle cx="187.0" cy="189.4" r="4.3" fill="#a4e2d3" opacity=".85"/><circle cx="182.5" cy="204.0" r="2.1" fill="#f2d27e" opacity=".85"/><circle cx="147.0" cy="224.1" r="4.5" fill="#a4e2d3" opacity=".85"/><circle cx="117.0" cy="208.0" r="3.2" fill="#e9e6ff" opacity=".85"/><circle cx="82.8" cy="224.1" r="3.6" fill="#b99cf0" opacity=".85"/><circle cx="62.6" cy="177.0" r="3.7" fill="#b99cf0" opacity=".85"/><circle cx="45.9" cy="160.9" r="3.6" fill="#b99cf0" opacity=".85"/><circle cx="35.7" cy="136.7" r="2.3" fill="#e9e6ff" opacity=".85"/><circle cx="49.2" cy="96.1" r="2.6" fill="#e9e6ff" opacity=".85"/><circle cx="45.7" cy="62.0" r="3.9" fill="#b99cf0" opacity=".85"/></g>
+<g fill="none" stroke="#f2d27e" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

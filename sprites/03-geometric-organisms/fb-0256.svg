@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0256 · Geometric Organisms specimen 056</title>
+<desc id="desc">Original procedural vector sprite: prime geometry, knots, mandalas and symmetry. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9f87"/><stop offset=".52" stop-color="#f5d77e"/><stop offset="1" stop-color="#85d9d0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#f5eaff" stop-opacity=".3"/><stop offset="1" stop-color="#f5eaff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 32s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 4.15s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 6.68s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><polygon points="93.26,132.27 113.21,96.28 153.60,104.13 158.61,144.97 121.32,162.36" fill="none" stroke="#ff9f87" stroke-width="2.5" opacity=".9"/><polygon points="79.37,133.97 98.51,88.87 147.15,82.90 176.63,122.03 157.49,167.13 108.85,173.10" fill="none" stroke="#f5d77e" stroke-width="2.5" opacity=".9"/><polygon points="65.47,135.68 83.01,83.90 134.43,65.33 181.01,93.95 187.67,148.21 149.40,187.25 95.02,181.68" fill="none" stroke="#85d9d0" stroke-width="2.5" opacity=".9"/><polygon points="51.57,137.38 67.32,80.59 118.62,51.57 175.41,67.32 204.43,118.62 188.68,175.41 137.38,204.43 80.59,188.68" fill="none" stroke="#a9a5ff" stroke-width="2.5" opacity=".9"/><polygon points="37.68,139.09 89.54,45.53 194.55,65.94 207.59,172.12 110.64,217.33" fill="none" stroke="#f5eaff" stroke-width="2.5" opacity=".9"/><path d="M128 128 L214.00 128.00" stroke="#85d9d0" stroke-width="1.3" opacity=".65"/><path d="M128 128 L154.58 209.79" stroke="#85d9d0" stroke-width="1.3" opacity=".65"/><path d="M128 128 L58.42 178.55" stroke="#85d9d0" stroke-width="1.3" opacity=".65"/><path d="M128 128 L58.42 77.45" stroke="#85d9d0" stroke-width="1.3" opacity=".65"/><path d="M128 128 L154.58 46.21" stroke="#85d9d0" stroke-width="1.3" opacity=".65"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="21" fill="url(#core)" stroke="#f5eaff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#a9a5ff" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#f5eaff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#f5eaff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="238.9" cy="129.5" r="2.6" fill="#85d9d0" opacity=".85"/><circle cx="234.7" cy="155.5" r="4.5" fill="#85d9d0" opacity=".85"/><circle cx="205.8" cy="189.4" r="3.2" fill="#a9a5ff" opacity=".85"/><circle cx="173.9" cy="226.5" r="3.2" fill="#f5d77e" opacity=".85"/><circle cx="154.8" cy="218.6" r="3.0" fill="#ff9f87" opacity=".85"/><circle cx="113.6" cy="235.1" r="4.2" fill="#f5eaff" opacity=".85"/><circle cx="73.0" cy="212.9" r="2.3" fill="#85d9d0" opacity=".85"/><circle cx="52.6" cy="196.7" r="1.7" fill="#ff9f87" opacity=".85"/><circle cx="46.6" cy="157.3" r="2.6" fill="#ff9f87" opacity=".85"/><circle cx="19.1" cy="139.2" r="3.0" fill="#ff9f87" opacity=".85"/><circle cx="38.3" cy="83.8" r="2.4" fill="#85d9d0" opacity=".85"/><circle cx="67.5" cy="74.7" r="3.6" fill="#f5d77e" opacity=".85"/><circle cx="87.2" cy="34.7" r="3.5" fill="#f5d77e" opacity=".85"/></g>
+<g fill="none" stroke="#a9a5ff" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

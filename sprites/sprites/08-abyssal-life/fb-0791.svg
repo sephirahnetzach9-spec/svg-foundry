@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0791 · Abyssal Life specimen 091</title>
+<desc id="desc">Original procedural vector sprite: deep-sea organisms, luminous fins and fluid forms. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70d8d1"/><stop offset=".52" stop-color="#8ca8f4"/><stop offset="1" stop-color="#b8a0eb"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d5f4ff" stop-opacity=".3"/><stop offset="1" stop-color="#d5f4ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 34s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 3.44s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 4.55s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path class="fin" d="M128 128 Q179.2 137.3 208.0 128.0 Q191.2 123.3 128 128Z" fill="#70d8d1" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q167.7 161.6 197.3 168.0 Q179.7 147.6 128 128Z" fill="#8ca8f4" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q145.5 177.0 168.0 197.3 Q157.5 163.0 128 128Z" fill="#b8a0eb" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q118.7 179.2 128.0 208.0 Q130.7 165.2 128 128Z" fill="#f3a9ca" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q94.4 167.7 88.0 197.3 Q106.4 153.7 128 128Z" fill="#d5f4ff" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q79.0 145.5 58.7 168.0 Q91.0 131.5 128 128Z" fill="#70d8d1" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q76.8 118.7 48.0 128.0 Q88.8 104.7 128 128Z" fill="#8ca8f4" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q88.3 94.4 58.7 88.0 Q100.3 80.4 128 128Z" fill="#b8a0eb" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q110.5 79.0 88.0 58.7 Q122.5 65.0 128 128Z" fill="#f3a9ca" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q137.3 76.8 128.0 48.0 Q149.3 62.8 128 128Z" fill="#d5f4ff" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q161.6 88.3 168.0 58.7 Q173.6 74.3 128 128Z" fill="#70d8d1" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><path class="fin" d="M128 128 Q177.0 110.5 197.3 88.0 Q189.0 96.5 128 128Z" fill="#8ca8f4" fill-opacity=".55" stroke="#d5f4ff" stroke-width="1.5"/><circle cx="164.2" cy="190.3" r="1.5" fill="#d5f4ff"/><circle cx="143.3" cy="116.7" r="3.2" fill="#d5f4ff"/><circle cx="86.5" cy="89.2" r="1.6" fill="#d5f4ff"/><circle cx="124.6" cy="62.4" r="2.2" fill="#d5f4ff"/><circle cx="119.7" cy="105.0" r="2.3" fill="#d5f4ff"/><circle cx="156.9" cy="143.6" r="3.5" fill="#d5f4ff"/><circle cx="173.0" cy="140.9" r="1.6" fill="#d5f4ff"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="16" fill="url(#core)" stroke="#d5f4ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f3a9ca" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#d5f4ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#d5f4ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="237.5" cy="127.4" r="4.4" fill="#8ca8f4" opacity=".85"/><circle cx="228.3" cy="176.0" r="2.9" fill="#f3a9ca" opacity=".85"/><circle cx="204.8" cy="202.5" r="4.3" fill="#d5f4ff" opacity=".85"/><circle cx="178.3" cy="196.8" r="2.6" fill="#70d8d1" opacity=".85"/><circle cx="154.4" cy="217.7" r="3.1" fill="#d5f4ff" opacity=".85"/><circle cx="118.4" cy="233.0" r="3.6" fill="#b8a0eb" opacity=".85"/><circle cx="83.8" cy="200.7" r="3.7" fill="#f3a9ca" opacity=".85"/><circle cx="54.0" cy="184.8" r="3.5" fill="#d5f4ff" opacity=".85"/><circle cx="26.5" cy="152.7" r="4.1" fill="#8ca8f4" opacity=".85"/><circle cx="47.8" cy="124.4" r="4.3" fill="#8ca8f4" opacity=".85"/><circle cx="40.1" cy="84.5" r="2.4" fill="#d5f4ff" opacity=".85"/><circle cx="38.2" cy="61.5" r="4.5" fill="#d5f4ff" opacity=".85"/><circle cx="77.0" cy="38.5" r="3.0" fill="#8ca8f4" opacity=".85"/><circle cx="105.9" cy="36.5" r="2.7" fill="#8ca8f4" opacity=".85"/><circle cx="140.7" cy="25.8" r="2.3" fill="#f3a9ca" opacity=".85"/></g>
+<g fill="none" stroke="#f3a9ca" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

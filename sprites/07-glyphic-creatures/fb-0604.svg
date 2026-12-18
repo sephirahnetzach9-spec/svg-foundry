@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0604 · Glyphic Creatures specimen 004</title>
+<desc id="desc">Original procedural vector sprite: ornamental letterforms, sigils and invented visual alphabets. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c0a4"/><stop offset=".52" stop-color="#b99cf0"/><stop offset="1" stop-color="#a4e2d3"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e9e6ff" stop-opacity=".3"/><stop offset="1" stop-color="#e9e6ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 34s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 4.24s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 6.89s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path d="M128 128 Q228.0 100.0 208.0 128.0 M208.0 128.0 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q209.3 151.4 189.3 179.4 M189.3 179.4 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q161.9 178.8 141.9 206.8 M141.9 206.8 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#a4e2d3" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q108.0 169.3 88.0 197.3 M88.0 197.3 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f2d27e" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q72.8 127.4 52.8 155.4 M52.8 155.4 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#e9e6ff" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q72.8 72.6 52.8 100.6 M52.8 100.6 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f5c0a4" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q108.0 30.7 88.0 58.7 M88.0 58.7 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#b99cf0" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q161.9 21.2 141.9 49.2 M141.9 49.2 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#a4e2d3" stroke-width="3.4" stroke-linecap="round"/><path d="M128 128 Q209.3 48.6 189.3 76.6 M189.3 76.6 q-12 -10 -3 -20 q12 -4 13 8" fill="none" stroke="#f2d27e" stroke-width="3.4" stroke-linecap="round"/><circle cx="128" cy="128" r="34" fill="none" stroke="#f2d27e" stroke-width="2.5"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="24" fill="url(#core)" stroke="#e9e6ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f2d27e" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#e9e6ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#e9e6ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="219.3" cy="117.8" r="3.4" fill="#e9e6ff" opacity=".85"/><circle cx="218.6" cy="155.6" r="2.1" fill="#a4e2d3" opacity=".85"/><circle cx="193.9" cy="180.5" r="4.0" fill="#a4e2d3" opacity=".85"/><circle cx="169.9" cy="206.2" r="1.6" fill="#e9e6ff" opacity=".85"/><circle cx="151.8" cy="219.3" r="2.3" fill="#f2d27e" opacity=".85"/><circle cx="111.0" cy="222.4" r="4.4" fill="#e9e6ff" opacity=".85"/><circle cx="84.5" cy="209.8" r="1.8" fill="#a4e2d3" opacity=".85"/><circle cx="57.5" cy="192.0" r="1.6" fill="#f5c0a4" opacity=".85"/><circle cx="50.8" cy="156.3" r="2.7" fill="#a4e2d3" opacity=".85"/><circle cx="42.9" cy="130.3" r="2.8" fill="#f2d27e" opacity=".85"/><circle cx="47.3" cy="95.2" r="2.1" fill="#f5c0a4" opacity=".85"/><circle cx="47.0" cy="73.2" r="2.1" fill="#e9e6ff" opacity=".85"/><circle cx="85.6" cy="44.0" r="3.5" fill="#f2d27e" opacity=".85"/><circle cx="116.7" cy="35.9" r="1.7" fill="#e9e6ff" opacity=".85"/><circle cx="147.3" cy="24.8" r="3.2" fill="#b99cf0" opacity=".85"/><circle cx="162.1" cy="55.3" r="1.6" fill="#a4e2d3" opacity=".85"/><circle cx="197.2" cy="78.4" r="2.8" fill="#b99cf0" opacity=".85"/></g>
+<g fill="none" stroke="#f2d27e" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

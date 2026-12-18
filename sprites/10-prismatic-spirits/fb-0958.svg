@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0958 · Prismatic Spirits specimen 058</title>
+<desc id="desc">Original procedural vector sprite: iridescent entities, spectral masks and impossible silhouettes. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2a8d0"/><stop offset=".52" stop-color="#a99bf5"/><stop offset="1" stop-color="#8de1d3"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e8f4ff" stop-opacity=".3"/><stop offset="1" stop-color="#e8f4ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 24s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 3.88s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 6.25s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path d="M158.0 128.0 Q209.1 141.1 156.5 137.4" fill="none" stroke="#f2a8d0" stroke-width="2.4" stroke-linecap="round"/><path d="M143.0 154.0 Q161.2 215.1 134.1 157.4" fill="none" stroke="#a99bf5" stroke-width="3.9" stroke-linecap="round"/><path d="M113.0 154.0 Q72.9 195.7 105.6 147.9" fill="none" stroke="#8de1d3" stroke-width="2.4" stroke-linecap="round"/><path d="M98.0 128.0 Q45.5 114.7 99.5 118.6" fill="none" stroke="#f7d68c" stroke-width="2.9" stroke-linecap="round"/><path d="M113.0 102.0 Q95.3 42.1 121.9 98.6" fill="none" stroke="#e8f4ff" stroke-width="4.9" stroke-linecap="round"/><path d="M143.0 102.0 Q191.0 50.7 150.4 108.1" fill="none" stroke="#f2a8d0" stroke-width="2.0" stroke-linecap="round"/><path d="M128 42 C174 74 190 112 128 214 C66 112 82 74 128 42Z" fill="#a99bf5" fill-opacity=".16" stroke="#e8f4ff" stroke-width="2"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="20" fill="url(#core)" stroke="#e8f4ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f7d68c" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#e8f4ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#e8f4ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="237.0" cy="117.9" r="3.5" fill="#8de1d3" opacity=".85"/><circle cx="206.2" cy="161.7" r="3.7" fill="#e8f4ff" opacity=".85"/><circle cx="208.7" cy="185.2" r="4.1" fill="#e8f4ff" opacity=".85"/><circle cx="178.9" cy="209.8" r="2.9" fill="#e8f4ff" opacity=".85"/><circle cx="145.8" cy="227.6" r="3.0" fill="#a99bf5" opacity=".85"/><circle cx="108.8" cy="215.3" r="4.4" fill="#e8f4ff" opacity=".85"/><circle cx="75.9" cy="225.6" r="2.3" fill="#8de1d3" opacity=".85"/><circle cx="48.4" cy="189.4" r="1.8" fill="#a99bf5" opacity=".85"/><circle cx="41.9" cy="151.6" r="3.3" fill="#e8f4ff" opacity=".85"/><circle cx="25.7" cy="138.8" r="3.2" fill="#f2a8d0" opacity=".85"/><circle cx="23.6" cy="99.7" r="1.8" fill="#f7d68c" opacity=".85"/></g>
+<g fill="none" stroke="#f7d68c" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>

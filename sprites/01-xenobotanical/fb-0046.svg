@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">fb-0046 · Xenobotanical specimen 046</title>
+<desc id="desc">Original procedural vector sprite: alien flora, tendrils, blossoms and seed-pods. Transparent background, animated ornamental geometry.</desc>
+<defs>
+ <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5a7d7"/><stop offset=".52" stop-color="#9b78dc"/><stop offset="1" stop-color="#b9f3dc"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#e8f3ff" stop-opacity=".3"/><stop offset="1" stop-color="#e8f3ff" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .slowspin{transform-origin:128px 128px;animation:spin 25s linear infinite}
+ .pulse{transform-origin:128px 128px;animation:pulse 4.37s ease-in-out infinite}
+ .bloom{transform-origin:128px 128px;animation:breathe 6.66s ease-in-out infinite alternate}
+ .orbit-1,.orbit-3{animation-direction:reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes pulse{0%,100%{transform:scale(.96)}50%{transform:scale(1.045)}}
+ @keyframes breathe{from{transform:scale(.94)}to{transform:scale(1.04)}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+</defs>
+<circle cx="128" cy="128" r="116" fill="url(#halo)"/>
+<g class="slowspin" filter="url(#glow)"><path class="bloom" d="M128 128 C149.1 139.5 194.7 143.8 188.6 128.0 C179.9 114.5 143.8 119.4 128 128Z" fill="#b9f3dc" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C138.3 149.7 168.2 176.8 172.6 160.4 C173.5 144.4 145.9 130.3 128 128Z" fill="#f5a7d7" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C123.6 151.6 130.1 185.7 143.3 175.0 C153.4 162.6 141.1 140.4 128 128Z" fill="#9b78dc" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C110.5 144.5 93.1 184.0 110.1 183.1 C125.6 179.0 131.3 145.7 128 128Z" fill="#f5a7d7" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C104.2 131.1 68.9 151.4 83.2 160.6 C98.1 166.4 120.3 144.3 128 128Z" fill="#e8f3ff" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C106.9 116.5 67.8 112.2 73.9 128.0 C82.6 141.5 112.2 136.6 128 128Z" fill="#b9f3dc" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C117.7 106.3 87.1 78.7 82.7 95.1 C81.8 111.1 110.1 125.7 128 128Z" fill="#f8d68a" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C132.4 104.4 122.1 58.7 109.0 69.4 C98.8 81.8 114.9 115.6 128 128Z" fill="#9b78dc" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C145.5 111.5 160.4 79.4 143.5 80.4 C128.0 84.5 124.7 110.3 128 128Z" fill="#e8f3ff" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path class="bloom" d="M128 128 C151.8 124.9 182.4 108.0 168.1 98.8 C153.2 93.0 135.7 111.7 128 128Z" fill="#9b78dc" fill-opacity=".56" stroke="#e8f3ff" stroke-width="1.6"/><path d="M128 128 Q166.6 67.2 151.6 89.2" fill="none" stroke="#b9f3dc" stroke-width="2" stroke-linecap="round"/><path d="M128 128 Q145.5 167.4 130.5 189.4" fill="none" stroke="#b9f3dc" stroke-width="2" stroke-linecap="round"/><path d="M128 128 Q117.9 60.4 102.9 82.4" fill="none" stroke="#b9f3dc" stroke-width="2" stroke-linecap="round"/><path d="M128 128 Q156.9 138.0 141.9 160.0" fill="none" stroke="#b9f3dc" stroke-width="2" stroke-linecap="round"/></g>
+<g class="pulse">
+      <circle cx="128" cy="128" r="22" fill="url(#core)" stroke="#e8f3ff" stroke-width="2"/>
+      <circle cx="128" cy="128" r="8" fill="#f8d68a" opacity=".9"/>
+      <path d="M128 102 L128 154 M102 128 L154 128" stroke="#e8f3ff" stroke-width="1" opacity=".7"/>
+      <circle cx="128" cy="128" r="104" fill="none" stroke="#e8f3ff" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 7"/>
+    </g>
+<g><circle cx="220.5" cy="122.7" r="3.2" fill="#b9f3dc" opacity=".85"/><circle cx="215.9" cy="167.6" r="2.1" fill="#9b78dc" opacity=".85"/><circle cx="202.2" cy="178.3" r="2.5" fill="#e8f3ff" opacity=".85"/><circle cx="193.1" cy="218.0" r="3.6" fill="#f8d68a" opacity=".85"/><circle cx="139.1" cy="226.1" r="2.8" fill="#b9f3dc" opacity=".85"/><circle cx="98.4" cy="233.7" r="3.5" fill="#e8f3ff" opacity=".85"/><circle cx="72.9" cy="207.0" r="3.1" fill="#e8f3ff" opacity=".85"/><circle cx="69.8" cy="182.1" r="2.1" fill="#f5a7d7" opacity=".85"/><circle cx="30.1" cy="158.1" r="3.4" fill="#b9f3dc" opacity=".85"/><circle cx="32.4" cy="132.1" r="3.6" fill="#b9f3dc" opacity=".85"/><circle cx="26.0" cy="90.2" r="1.8" fill="#e8f3ff" opacity=".85"/><circle cx="52.0" cy="71.7" r="3.3" fill="#f8d68a" opacity=".85"/><circle cx="90.1" cy="49.9" r="2.1" fill="#e8f3ff" opacity=".85"/></g>
+<g fill="none" stroke="#f8d68a" stroke-width="1.2" opacity=".75">
+ <path d="M128 8 v10 M128 238 v10 M8 128 h10 M238 128 h10"/>
+ <path d="M43 43 l8 8 M205 205 l8 8 M213 43 l-8 8 M43 213 l8 -8"/>
+</g>
+</svg>
